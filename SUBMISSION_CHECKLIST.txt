@@ -1,0 +1,9 @@
+best_model_project.h5
+tokenizer.json
+label_map.json
+classification_report.json
+demo_input_output.tsv
+model_val_scores.json
+requirements.txt
+SUBMISSION_CHECKLIST.txt
+Consumer Review of Clothing Product.ipynb

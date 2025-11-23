@@ -1,0 +1,56 @@
+{
+    "Materials": {
+        "precision": 0.2222222222222222,
+        "recall": 0.005865102639296188,
+        "f1-score": 0.011428571428571429,
+        "support": 341.0
+    },
+    "Construction": {
+        "precision": 0.46153846153846156,
+        "recall": 0.0213903743315508,
+        "f1-score": 0.04088586030664395,
+        "support": 561.0
+    },
+    "Color": {
+        "precision": 0.2,
+        "recall": 0.013289036544850499,
+        "f1-score": 0.024922118380062305,
+        "support": 301.0
+    },
+    "Finishing": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 301.0
+    },
+    "Durability": {
+        "precision": 0.7898550724637681,
+        "recall": 0.44672131147540983,
+        "f1-score": 0.5706806282722513,
+        "support": 244.0
+    },
+    "micro avg": {
+        "precision": 0.6580310880829016,
+        "recall": 0.07265446224256293,
+        "f1-score": 0.13086038124678,
+        "support": 1748.0
+    },
+    "macro avg": {
+        "precision": 0.3347231512448904,
+        "recall": 0.09745316499822146,
+        "f1-score": 0.1295834356775058,
+        "support": 1748.0
+    },
+    "weighted avg": {
+        "precision": 0.3361701901498937,
+        "recall": 0.07265446224256293,
+        "f1-score": 0.0993030557322644,
+        "support": 1748.0
+    },
+    "samples avg": {
+        "precision": 0.01256586947709769,
+        "recall": 0.009627077421970004,
+        "f1-score": 0.010481691663288743,
+        "support": 1748.0
+    }
+}
